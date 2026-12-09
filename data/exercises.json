@@ -1,0 +1,79 @@
+[
+  {"name": "Barbell Bench Press", "muscle_group": "Chest"},
+  {"name": "Incline Barbell Bench Press", "muscle_group": "Chest"},
+  {"name": "Dumbbell Bench Press", "muscle_group": "Chest"},
+  {"name": "Incline Dumbbell Press", "muscle_group": "Chest"},
+  {"name": "Dumbbell Fly", "muscle_group": "Chest"},
+  {"name": "Cable Crossover", "muscle_group": "Chest"},
+
+  {"name": "Pull-Up", "muscle_group": "Lats"},
+  {"name": "Chin-Up", "muscle_group": "Lats"},
+  {"name": "Lat Pulldown", "muscle_group": "Lats"},
+  {"name": "Straight-Arm Cable Pulldown", "muscle_group": "Lats"},
+  {"name": "Single-Arm Dumbbell Row", "muscle_group": "Lats"},
+
+  {"name": "Barbell Row", "muscle_group": "Mid Back"},
+  {"name": "Seated Cable Row", "muscle_group": "Mid Back"},
+  {"name": "Chest-Supported T-Bar Row", "muscle_group": "Mid Back"},
+  {"name": "Machine Row", "muscle_group": "Mid Back"},
+  {"name": "Inverted Row", "muscle_group": "Mid Back"},
+
+  {"name": "Barbell Shrug", "muscle_group": "Upper Back"},
+  {"name": "Dumbbell Shrug", "muscle_group": "Upper Back"},
+  {"name": "Rack Pull", "muscle_group": "Upper Back"},
+
+  {"name": "Overhead Press", "muscle_group": "Front Delts"},
+  {"name": "Seated Dumbbell Shoulder Press", "muscle_group": "Front Delts"},
+  {"name": "Arnold Press", "muscle_group": "Front Delts"},
+  {"name": "Dumbbell Front Raise", "muscle_group": "Front Delts"},
+
+  {"name": "Dumbbell Lateral Raise", "muscle_group": "Side Delts"},
+  {"name": "Cable Lateral Raise", "muscle_group": "Side Delts"},
+  {"name": "Upright Row", "muscle_group": "Side Delts"},
+
+  {"name": "Face Pull", "muscle_group": "Rear Delts"},
+  {"name": "Reverse Pec Deck", "muscle_group": "Rear Delts"},
+  {"name": "Bent-Over Dumbbell Reverse Fly", "muscle_group": "Rear Delts"},
+
+  {"name": "Barbell Curl", "muscle_group": "Biceps"},
+  {"name": "EZ-Bar Curl", "muscle_group": "Biceps"},
+  {"name": "Dumbbell Curl", "muscle_group": "Biceps"},
+  {"name": "Incline Dumbbell Curl", "muscle_group": "Biceps"},
+  {"name": "Preacher Curl", "muscle_group": "Biceps"},
+
+  {"name": "Tricep Rope Pushdown", "muscle_group": "Triceps"},
+  {"name": "Overhead Cable Tricep Extension", "muscle_group": "Triceps"},
+  {"name": "Skull Crusher", "muscle_group": "Triceps"},
+  {"name": "Close-Grip Bench Press", "muscle_group": "Triceps"},
+  {"name": "Dip", "muscle_group": "Triceps"},
+
+  {"name": "Hammer Curl", "muscle_group": "Forearms"},
+  {"name": "Barbell Wrist Curl", "muscle_group": "Forearms"},
+  {"name": "Reverse Barbell Curl", "muscle_group": "Forearms"},
+
+  {"name": "Cable Crunch", "muscle_group": "Abs"},
+  {"name": "Hanging Leg Raise", "muscle_group": "Abs"},
+  {"name": "Ab Wheel Rollout", "muscle_group": "Abs"},
+  {"name": "Decline Sit-Up", "muscle_group": "Abs"},
+
+  {"name": "Barbell Back Squat", "muscle_group": "Quads"},
+  {"name": "Front Squat", "muscle_group": "Quads"},
+  {"name": "Leg Press", "muscle_group": "Quads"},
+  {"name": "Hack Squat", "muscle_group": "Quads"},
+  {"name": "Bulgarian Split Squat", "muscle_group": "Quads"},
+  {"name": "Leg Extension", "muscle_group": "Quads"},
+
+  {"name": "Deadlift", "muscle_group": "Hamstrings"},
+  {"name": "Romanian Deadlift", "muscle_group": "Hamstrings"},
+  {"name": "Lying Leg Curl", "muscle_group": "Hamstrings"},
+  {"name": "Seated Leg Curl", "muscle_group": "Hamstrings"},
+
+  {"name": "Barbell Hip Thrust", "muscle_group": "Glutes"},
+  {"name": "Glute Bridge", "muscle_group": "Glutes"},
+  {"name": "Cable Glute Kickback", "muscle_group": "Glutes"},
+  {"name": "Walking Lunge", "muscle_group": "Glutes"},
+
+  {"name": "Standing Calf Raise", "muscle_group": "Calves"},
+  {"name": "Seated Calf Raise", "muscle_group": "Calves"},
+  {"name": "Leg Press Calf Raise", "muscle_group": "Calves"}
+]
