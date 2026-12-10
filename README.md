@@ -1,3 +1,5 @@
+# I acknowledge the use of Claude (Opus 5.5, Anthropic, https://claude.ai/) to review a draft of my work and provide feedback
+
 # Gym Tracker
 
 A Python application for logging gym workouts, tracking personal bests and estimating
